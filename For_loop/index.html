@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Array Operations</title>
+  </head>
+  <body>
+    <h2>Array Operations in JavaScript</h2>
+
+    <script>
+      // Create an array
+      let fruits = ["Apple", "Banana", "Cherry"];
+
+      console.log("Original Array:", fruits);
+
+      // ---- push() ----
+      // Adds an element to the END of the array
+      fruits.push("Mango");
+      console.log("After push:", fruits);
+
+      // ---- pop() ----
+      // Removes the LAST element
+      fruits.pop();
+      console.log("After pop:", fruits);
+
+      // ---- unshift() ----
+      // Adds an element to the BEGINNING of the array
+      fruits.unshift("Orange");
+      console.log("After unshift:", fruits);
+
+      // ---- shift() ----
+      // Removes the FIRST element
+      fruits.shift();
+      console.log("After shift:", fruits);
+
+      // ---- Print all elements using for loop ----
+      document.write("<h3>All Fruits:</h3>");
+      for (let i = 0; i < fruits.length; i++) {
+        document.write(fruits[i] + "<br>");
+      }
+    </script>
+  </body>
+</html>
